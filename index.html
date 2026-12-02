@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tajemnica Obserwatorium — Regulamin i Polityka Prywatności</title>
+  <meta name="description" content="Regulamin, zasady bezpiecznego odkrywania oraz Polityka Prywatności aplikacji mobilnej Tajemnica Obserwatorium." />
+  <style>
+    :root {
+      --ink: #102c30;
+      --ink-soft: #2c4a4e;
+      --paper: #f6f0e4;
+      --card: #ffffff;
+      --gold: #8c6026;
+      --gold-soft: #efe3cc;
+      --border: #e3dac9;
+      --muted: #566b6d;
+      --ok-bg: #edf5f1;
+      --ok-border: #c5dfd1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 20px 14px 48px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(16, 44, 48, 0.07);
+      overflow: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #102c30 0%, #194248 100%);
+      color: #f8f3e9;
+      padding: 28px 28px 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand svg {
+      flex: 0 0 52px;
+      width: 52px;
+      height: 52px;
+      border-radius: 13px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+    header h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.45rem, 3.2vw, 2rem);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 0.94rem;
+      color: #d9e4e2;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(248, 243, 233, 0.14);
+      border: 1px solid rgba(227, 185, 118, 0.4);
+      color: #f5e6cb;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 14px 28px;
+      background: #fbf8f2;
+      border-bottom: 1px solid var(--border);
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    nav a:hover, nav a:focus-visible {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      outline: none;
+    }
+    .content {
+      padding: 26px 28px 34px;
+    }
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta code {
+      background: #f3ede1;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.86em;
+      color: var(--ink);
+    }
+    .summary-box {
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 26px;
+    }
+    .summary-box strong {
+      color: var(--ink);
+    }
+    .summary-box ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    section {
+      margin-top: 30px;
+      scroll-margin-top: 16px;
+    }
+    section:first-of-type {
+      margin-top: 0;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.45rem;
+      color: var(--ink);
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--gold-soft);
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 1.04rem;
+      color: var(--gold);
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--ink-soft);
+    }
+    ul, ol {
+      margin: 0 0 14px;
+      padding-left: 22px;
+      color: var(--ink-soft);
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--gold); }
+    .contact-card {
+      background: #fbf8f2;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .contact-card p:last-child { margin-bottom: 0; }
+    .notice {
+      background: #fdf6e9;
+      border-left: 4px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+      margin: 14px 0;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+    footer {
+      padding: 16px 28px;
+      background: #fbf8f2;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    @media (max-width: 600px) {
+      body { padding: 10px 8px 32px; }
+      header, nav, .content, footer { padding-left: 18px; padding-right: 18px; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      main { box-shadow: none; border: none; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="108" height="108" rx="22" fill="#0d2529" />
+          <path fill="#E3B976" d="M24,67A30,30 0,0 1,84,67Z M29,71H79V88H29Z" />
+          <path fill="#0d2529" d="M51,39H57V67H51Z M50,76H58V88H50Z" />
+          <path fill="#F8F3E9" d="M78,16L80,23L87,25L80,27L78,34L76,27L69,25L76,23Z M29,22L30,26L34,27L30,28L29,32L28,28L24,27L28,26Z" />
+        </svg>
+        <div>
+          <h1>Tajemnica Obserwatorium</h1>
+          <p class="subtitle">Regulamin, Polityka Prywatności i zasady bezpiecznej zabawy</p>
+        </div>
+      </div>
+      <div class="badges">
+        <span class="badge">100% Offline</span>
+        <span class="badge">Bezpłatna</span>
+        <span class="badge">Brak reklam</span>
+        <span class="badge">Brak analityki i kont</span>
+      </div>
+    </header>
+
+    <nav aria-label="Nawigacja po dokumencie">
+      <a href="#regulamin">Regulamin</a>
+      <a href="#polityka-prywatnosci">Polityka prywatności</a>
+      <a href="#bezpieczenstwo">Bezpieczeństwo</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="#english">English Summary</a>
+    </nav>
+
+    <div class="content">
+      <div class="meta">
+        Aplikacja mobilna: <strong>Tajemnica Obserwatorium</strong> (Android) &bull;
+        Wydawca: <strong>Evgheni Scura</strong>, Polska &bull;
+        Data aktualizacji: <strong>2 grudnia 2026</strong>
+      </div>
+
+      <div class="summary-box">
+        <strong>Najważniejsze informacje w skrócie:</strong>
+        <ul>
+          <li>Aplikacja jest bezpłatna, działa w pełni offline i nie wymaga zakładania konta.</li>
+          <li>Nie wyświetla reklam, nie zawiera mikropłatności i nie wysyła danych użytkownika na żadne serwery.</li>
+          <li>Postęp gry zapisywany jest wyłącznie lokalnie na urządzeniu (oraz ewentualnie w prywatnej kopii zapasowej systemu Android, jeśli użytkownik ma ją włączoną w ustawieniach telefonu).</li>
+          <li>Ta strona nie używa plików cookies ani narzędzi śledzących.</li>
+        </ul>
+      </div>
+
+      <!-- REGULAMIN -->
+      <section id="regulamin">
+        <h2>Regulamin korzystania z aplikacji</h2>
+
+        <h3>1. Wydawca</h3>
+        <p>
+          Wydawcą aplikacji mobilnej <strong>Tajemnica Obserwatorium</strong> (wraz z wbudowanymi modułami dodatkowymi, w tym quizami, grami logicznymi i modułem Warsztat detektywa) jest <strong>Evgheni Scura</strong>, zamieszkały w Polsce.
+          Kontakt z wydawcą: <a href="mailto:eugeniusz.scura@gmail.com">eugeniusz.scura@gmail.com</a>.
+        </p>
+
+        <h3>2. Przeznaczenie i charakter aplikacji</h3>
+        <p>
+          Aplikacja jest bezpłatną grą logiczno-edukacyjną prezentującą zagadki matematyczne, logiczne, szyfrowe, obserwacyjne oraz uproszczone modele działania prostych obwodów. Przeznaczona jest do rozrywki i nauki na ekranie urządzenia mobilnego, a w przypadku młodszych graczy — do wspólnego korzystania pod opieką rodzica lub opiekuna.
+        </p>
+
+        <h3>3. Wymagania techniczne i zasady korzystania</h3>
+        <ul>
+          <li>Do korzystania z aplikacji wymagane jest urządzenie z systemem Android w wersji 7.0 (API 24) lub nowszej.</li>
+          <li>Aplikacja działa bezpłatnie, bez reklam, bez zakupów w aplikacji (mikropłatności) i bez konieczności zakładania konta użytkownika.</li>
+          <li>Rozgrywka i zapis postępu działają w pełni offline. Opcjonalne czytanie poleceń wymaga zainstalowanego w systemie Android głosu syntezatora mowy (TTS) działającego offline.</li>
+          <li>Użytkownik otrzymuje niewyłączną, bezpłatną licencję na korzystanie z aplikacji do własnego, niekomercyjnego użytku osobistego lub rodzinnego.</li>
+        </ul>
+
+        <h3>4. Zapis postępu i kopia zapasowa</h3>
+        <p>
+          Postęp rozgrywki zapisywany jest lokalnie w pamięci urządzenia (w bazie SQLite). Można go w dowolnej chwili usunąć w aplikacji (w sekcji <em>Dla rodzica i informacje &rarr; Rozpocznij od nowa</em>) lub poprzez wyczyszczenie danych aplikacji w ustawieniach systemu Android.
+        </p>
+        <p>
+          Wyczyszczenie danych aplikacji, jej odinstalowanie lub awaria urządzenia może skutkować utratą postępu. Jeżeli w urządzeniu włączona jest systemowa kopia zapasowa Androida, system może automatycznie przywrócić zapis gry po ponownej instalacji — funkcja ta zależy wyłącznie od ustawień i działania systemu operacyjnego, a wydawca nie gwarantuje jej dostępności ani nie ma dostępu do tych kopii.
+        </p>
+
+        <h3>5. Własność intelektualna</h3>
+        <p>
+          Treść zagadek, grafiki, ilustracje, interfejs oraz kod aplikacji podlegają ochronie prawa autorskiego. Zabrania się kopiowania, rozpowszechniania i komercyjnego wykorzystywania zasobów aplikacji bez zgody wydawcy, z wyjątkiem komponentów open-source udostępnianych na ich własnych licencjach (pełna lista licencji dostępna jest w aplikacji w sekcji <em>Dla rodzica i informacje &rarr; Licencje oprogramowania</em>).
+        </p>
+
+        <h3>6. Zgłaszanie błędów i wsparcie</h3>
+        <p>
+          W przypadku zauważenia błędu lub problemów technicznych prosimy o wiadomość na adres <a href="mailto:eugeniusz.scura@gmail.com">eugeniusz.scura@gmail.com</a> z opisem ekranu, wykonywanej czynności i modelu urządzenia. W zgłoszeniu nie należy podawać danych osobowych dzieci.
+        </p>
+
+        <h3>7. Prawa użytkownika i odpowiedzialność</h3>
+        <p>
+          Postanowienia niniejszego regulaminu nie wyłączają ani nie ograniczają praw przysługujących użytkownikowi na mocy bezwzględnie obowiązujących przepisów prawa, w tym przepisów o ochronie konsumentów.
+        </p>
+
+        <h3>8. Zmiany regulaminu</h3>
+        <p>
+          Wydawca może aktualizować aplikację oraz niniejszy regulamin (np. w związku z dodaniem nowych rozdziałów lub zmianą wymogów prawnych). Aktualna wersja dokumentu jest dostępna pod tym adresem internetowym oraz w aplikacji.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- POLITYKA PRYWATNOŚCI -->
+      <section id="polityka-prywatnosci">
+        <h2>Polityka Prywatności</h2>
+
+        <h3>1. Administrator danych</h3>
+        <p>
+          Wydawcą aplikacji oraz administratorem danych (wyłącznie w zakresie dobrowolnej korespondencji e-mailowej) jest <strong>Evgheni Scura</strong>, Polska, e-mail: <a href="mailto:eugeniusz.scura@gmail.com">eugeniusz.scura@gmail.com</a>.
+        </p>
+
+        <h3>2. Brak zbierania danych przez aplikację</h3>
+        <p>
+          Aplikacja <strong>Tajemnica Obserwatorium</strong> nie wymaga uprawnienia dostępu do internetu (<code>INTERNET</code>) i działa całkowicie lokalnie na urządzeniu:
+        </p>
+        <ul>
+          <li>Nie zbiera, nie przesyła ani nie udostępnia żadnych danych osobowych, identyfikatorów reklamowych, lokalizacji ani statystyk użycia.</li>
+          <li>Nie zawiera żadnych zewnętrznych SDK reklamowych, analitycznych ani społecznościowych.</li>
+          <li>Nie wymaga logowania, rejestracji ani podawania imienia, wieku czy adresu e-mail.</li>
+        </ul>
+
+        <h3>3. Dane zapisywane lokalnie i kopia zapasowa systemu Android</h3>
+        <p>
+          Aplikacja przechowuje wyłącznie lokalnie na urządzeniu stan postępu gracza (rozwiązane zagadki, wyniki quizów i gier, stan modułu Warsztat detektywa, wybrany język oraz ustawienie automatycznego czytania). Dane te służą wyłącznie do wznowienia gry i wyświetlania osiągnięć. Wydawca nigdy ich nie otrzymuje.
+        </p>
+        <p>
+          <strong>Kopia zapasowa systemu Android (Auto Backup):</strong> jeżeli użytkownik włączył w ustawieniach telefonu kopię zapasową systemu Android, system operacyjny może zapisać lokalny stan gry w prywatnym folderze na koncie Google właściciela urządzenia i przywrócić go przy ponownej instalacji gry (także na nowym telefonie). Kopię wykonuje i kontroluje wyłącznie system Android — wydawca nie ma do niej dostępu. Funkcję można wyłączyć w ustawieniach systemu telefonu. Po skasowaniu postępu w aplikacji dawny zapis zniknie z kopii systemowej przy wykonaniu kolejnej kopii przez system.
+        </p>
+
+        <h3>4. Systemowy syntezator mowy (TTS)</h3>
+        <p>
+          Opcjonalne czytanie poleceń korzysta z wbudowanego w system Android mechanizmu Text-to-Speech i głosu oznaczonego jako offline. Aplikacja przekazuje wyłącznie treść polecenia do usługi systemowej, nie nagrywa dźwięku i nie wymaga dostępu do mikrofonu.
+        </p>
+
+        <h3>5. Prywatność dzieci</h3>
+        <p>
+          Aplikacja nie gromadzi świadomie żadnych danych osobowych dzieci ani dorosłych. Resetowanie całego postępu w aplikacji zabezpieczone jest zadaniem rachunkowym dla opiekuna (bramka rodzica). Prosimy o nieumieszczanie danych osobowych dzieci w wiadomościach e-mail kierowanych do wydawcy.
+        </p>
+
+        <h3>6. Korespondencja e-mail i prawa RODO</h3>
+        <p>
+          Jeżeli dobrowolnie napiszesz do wydawcy na adres <a href="mailto:eugeniusz.scura@gmail.com">eugeniusz.scura@gmail.com</a>, otrzymamy Twój adres e-mail oraz treść wiadomości. Dane te przetwarzane są wyłącznie w celu obsługi zgłoszenia i udzielenia odpowiedzi na podstawie uzasadnionego interesu administratora (art. 6 ust. 1 lit. f RODO) i przechowywane przez okres niezbędny do zakończenia korespondencji oraz ewentualnej ochrony przed roszczeniami.
+        </p>
+        <p>
+          Poczta obsługiwana jest przez usługę Gmail (Google), co może wiązać się z przetwarzaniem technicznym poza Europejskim Obszarem Gospodarczym zgodnie ze standardowymi zabezpieczeniami dostawcy poczty.
+        </p>
+        <p>
+          W odniesieniu do danych przekazanych w korespondencji przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, wniesienia sprzeciwu oraz prawo wniesienia skargi do <strong>Prezesa Urzędu Ochrony Danych Osobowych (PUODO)</strong>.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- BEZPIECZEŃSTWO -->
+      <section id="bezpieczenstwo">
+        <h2>Zasady bezpiecznego odkrywania</h2>
+        <div class="notice">
+          <strong>Ważne:</strong> wszystkie zagadki i doświadczenia wykonujemy wyłącznie w aplikacji. Gra nie jest instrukcją napraw prawdziwych urządzeń elektrycznych ani elektronicznych.
+        </div>
+        <ul>
+          <li>Nie wkładaj żadnych przedmiotów do gniazdek sieciowych ani oprawek żarówek.</li>
+          <li>Nie dotykaj przewodów, nie otwieraj zasilaczy, ładowarek, komputerów ani nie wyjmuj akumulatorów z prawdziwych urządzeń.</li>
+          <li>Uproszczone modele obwodów w module dodatkowym korzystają z wirtualnego zasilania niskonapięciowego — nie przenoś tych czynności na sprzęt podłączany do sieci 230 V.</li>
+          <li>Prawdziwy niesprawny sprzęt zawsze zostaw dorosłemu lub wykwalifikowanemu serwisantowi.</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <!-- KONTAKT -->
+      <section id="kontakt">
+        <h2>Kontakt i dane wydawcy</h2>
+        <div class="contact-card">
+          <p><strong>Wydawca:</strong> Evgheni Scura</p>
+          <p><strong>Kraj:</strong> Polska</p>
+          <p><strong>E-mail (wsparcie, błędy, prywatność):</strong> <a href="mailto:eugeniusz.scura@gmail.com">eugeniusz.scura@gmail.com</a></p>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ENGLISH SUMMARY -->
+      <section id="english" lang="en">
+        <h2>Privacy Policy &amp; Terms of Use (English Summary)</h2>
+        <p>
+          <strong>Tajemnica Obserwatorium (Mystery of the Observatory)</strong> is a free, 100% offline educational logic and puzzle game for Android published by <strong>Evgheni Scura</strong> (Poland, <a href="mailto:eugeniusz.scura@gmail.com">eugeniusz.scura@gmail.com</a>).
+        </p>
+        <ul>
+          <li><strong>No data collection:</strong> The app does not require the <code>INTERNET</code> permission, user accounts, or logins. It collects, transmits, and shares zero personal data, device identifiers, location data, or usage analytics.</li>
+          <li><strong>No ads or third-party trackers:</strong> The app contains no advertisements, no in-app purchases, and no third-party advertising or telemetry SDKs.</li>
+          <li><strong>Local progress &amp; Android Auto Backup:</strong> Game progress and preferences are saved locally on the device (SQLite) and can be erased anytime inside the app (<em>For Parents &amp; Info &rarr; Start Over</em>, protected by an adult math gate) or via Android app settings. If Android system backup is enabled by the device owner, Android may store a private backup of the app save in the owner's Google Account and restore it upon reinstall; the publisher has no access to this backup.</li>
+          <li><strong>Offline Text-to-Speech:</strong> Optional read-aloud uses Android's built-in offline TTS engine. The app never records audio and does not request microphone access.</li>
+          <li><strong>Safety &amp; Terms:</strong> All puzzles and simplified circuit models are virtual educational simulations and not real-world electrical repair guides. Do not apply simulated actions to real mains-powered equipment. Statutory consumer rights remain unaffected.</li>
+          <li><strong>Email support &amp; GDPR:</strong> If you email the publisher, your email address and message are used solely to reply to your inquiry (legitimate interest, Art. 6(1)(f) GDPR). Please do not include children's personal data. You may request access, rectification, erasure, restriction, or object by emailing the publisher, or lodge a complaint with the Polish Data Protection Authority (PUODO).</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Evgheni Scura &bull; Tajemnica Obserwatorium</span>
+      <span>Strona statyczna &bull; Bez plików cookies</span>
+    </footer>
+  </main>
+</body>
+</html>
